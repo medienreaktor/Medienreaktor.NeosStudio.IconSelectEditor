@@ -3,6 +3,12 @@
 
 # The CI and the tool configuration it reads.
 /.github export-ignore
+/phpcs.xml.dist export-ignore
+/phpstan.neon.dist export-ignore
+/phpunit.xml.dist export-ignore
+
+# The tests.
+/Tests export-ignore
 
 # Repository tooling.
 /.gitattributes export-ignore
