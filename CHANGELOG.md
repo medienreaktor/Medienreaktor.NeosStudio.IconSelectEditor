@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The labels come through the plugin API's `translate` from the translations
+  Studio has loaded already. The editor no longer downloads the whole
+  translation bundle of the installation once more on every Studio start.
+  This needs Neos Studio 2.0.4 or later (`medienreaktor/neos-studio`
+  `^2.0.4`); Studio 1 stays on 1.2.0.
 - The Composer package leaves out the tests and the configuration of the
   linters and PHPUnit.
 
