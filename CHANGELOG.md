@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-16
+
 ### Changed
 
 - The labels come through the plugin API's `translate` from the translations
@@ -68,7 +70,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Icons are fetched one source at a time, only for the source being looked
   at, instead of every configured source when the inspector opens.
 
-[Unreleased]: https://github.com/medienreaktor/Medienreaktor.NeosStudio.IconSelectEditor/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/medienreaktor/Medienreaktor.NeosStudio.IconSelectEditor/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/medienreaktor/Medienreaktor.NeosStudio.IconSelectEditor/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/medienreaktor/Medienreaktor.NeosStudio.IconSelectEditor/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/medienreaktor/Medienreaktor.NeosStudio.IconSelectEditor/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/medienreaktor/Medienreaktor.NeosStudio.IconSelectEditor/releases/tag/v1.0.0
