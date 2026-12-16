@@ -13,7 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Studio has loaded already. The editor no longer downloads the whole
   translation bundle of the installation once more on every Studio start.
   This needs Neos Studio 2.0.4 or later (`medienreaktor/neos-studio`
-  `^2.0.4`); Studio 1 stays on 1.2.0.
+  `^2.0.4`) and with it PHP 8.4, which Studio 2 requires; Studio 1 and PHP 8.2
+  and 8.3 stay on 1.2.0.
 - The Composer package leaves out the tests and the configuration of the
   linters and PHPUnit.
 

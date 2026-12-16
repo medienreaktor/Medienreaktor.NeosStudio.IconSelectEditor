@@ -12,7 +12,7 @@
     "neos-studio"
   ],
   "require": {
-    "php": "^8.2",
+    "php": "^8.4",
     "neos/neos": "^9.1",
     "medienreaktor/neos-studio": "^2.0.4",
     "beromir/neos-icon-select-editor": "^1.1"
